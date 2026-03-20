@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Punto Frio Distribuidora</title>
+    <meta
+      name="description"
+      content="Punto Frio Distribuidora - Precios mayoristas, entrega rapida."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a href="#" class="brand">
+          <img
+            class="brand-logo"
+            src="assets/logo.png"
+            alt="Punto Frio"
+            loading="lazy"
+          />
+          <span class="brand-titles">
+            <span class="brand-name">Punto Frio</span>
+            <span class="brand-sub">Distribuidora</span>
+          </span>
+        </a>
+        <nav class="menu">
+          <a href="#catalogo">Catalogo</a>
+          <a href="#promos">Promociones</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+        <button id="cart-toggle" class="btn btn-primary">Ver mi pedido</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero-banner">
+            <div class="hero-content">
+              <p class="badge">Entrega en el dia</p>
+              <h1>Bebidas alcoholicas y energizantes, frias y al instante</h1>
+              <p class="hero-text">Precios mayoristas, entrega rapida.</p>
+              <div class="hero-actions">
+                <button type="button" id="ver-catalogo-btn" class="btn btn-primary">
+                  Ver catalogo
+                </button>
+                <a href="#contacto" class="btn btn-outline">Pedir por WhatsApp</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="promos" class="section initially-hidden">
+        <div class="container">
+          <h2>Promociones</h2>
+          <div class="promos-grid">
+            <article class="promo-card">
+              <img
+                class="promo-image"
+                src="assets/fernet-coca.png"
+                alt="Fernet + Coca"
+                loading="lazy"
+              />
+              <h3>Fernet + Coca</h3>
+              <button class="btn btn-primary promo-add-btn" data-add-promo="1001">
+                Agregar
+              </button>
+            </article>
+            <article class="promo-card">
+              <img
+                class="promo-image"
+                src="assets/whisky-monster.png"
+                alt="Whisky + Energizantes"
+                loading="lazy"
+              />
+              <h3>Whisky + Energizantes</h3>
+              <button class="btn btn-primary promo-add-btn" data-add-promo="1002">
+                Agregar
+              </button>
+            </article>
+            <article class="promo-card">
+              <img
+                class="promo-image"
+                src="assets/jaggermaister-6-energizantes.png"
+                alt="Jägermaister + 6 Energizantes"
+                loading="lazy"
+              />
+              <h3>Jägermaister + 6 Energizantes</h3>
+              <button class="btn btn-primary promo-add-btn" data-add-promo="1003">
+                Agregar
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="catalogo" class="section section-dark initially-hidden">
+        <div class="container">
+          <div class="section-head">
+            <h2>Catalogo</h2>
+            <input
+              id="search"
+              type="search"
+              placeholder="Buscar producto..."
+              aria-label="Buscar producto"
+            />
+          </div>
+          <div id="product-grid" class="products-grid"></div>
+        </div>
+      </section>
+
+      <section id="contacto" class="section initially-hidden">
+        <div class="container">
+          <div class="contact-card">
+            <h2>Contacto</h2>
+            <p><strong>WhatsApp:</strong> +598 92 281 911</p>
+            <p><strong>Horarios:</strong> Consultar</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="bottom-contact-banner" role="contentinfo">
+      <div class="bottom-contact-inner">
+        <div class="bottom-contact-line">
+          <strong>Contacto :</strong> +598 92 281 911
+        </div>
+        <div class="bottom-contact-line">
+          <strong>Horario de Atención:</strong> Lun a Sab 8am - 17pm
+        </div>
+      </div>
+    </div>
+
+    <aside id="cart-panel" class="cart-panel" aria-hidden="true">
+      <div class="cart-header">
+        <h2>Tu pedido</h2>
+        <button id="cart-close" class="btn-close" aria-label="Cerrar carrito">x</button>
+      </div>
+      <ul id="cart-items" class="cart-items"></ul>
+      <p id="cart-total" class="cart-total">Total: $0</p>
+      <a
+        id="whatsapp-link"
+        class="btn btn-primary full"
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Enviar por WhatsApp
+      </a>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
